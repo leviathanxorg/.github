@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private Disclosure)
+    url: mailto:admin@leviathanx.org
+    about: Report security vulnerabilities privately instead of opening a public issue.
+  - name: Leviathan X Platform & Docs
+    url: https://leviathanx.org
+    about: Live Internet Exposure & Autonomous AI Agent Search Engine and MCP documentation.
