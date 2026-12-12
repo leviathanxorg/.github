@@ -1,0 +1,24 @@
+name: Bug Report
+description: Report a reproducible bug in a Leviathan X tool or service.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version / Commit SHA
+      placeholder: "e.g. v2.0.0 or commit hash"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+      placeholder: "Exact command, input, and observed output..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new capability, MCP tool, or improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      placeholder: "What concrete workflow or gap does this solve?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution & Acceptance Criteria
+    validations:
+      required: true
